@@ -1,0 +1,106 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<title>Stil kılavuzu</title>
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Amiri:wght@400;700&amp;family=Andika:wght@400;700&amp;family=Baloo+2:wght@600;700;800&amp;family=Baloo+Bhaijaan+2:wght@600;700&amp;display=swap">
+<style>
+body{margin:0}
+a{color:#2E6B2F}a:hover{color:#1F4A20}
+button{font:inherit;cursor:pointer}
+</style>
+</helmet>
+<div style="width: 1240px; height: 900px; box-sizing: border-box; padding: 44px 48px; background: #FFF9EE; font-family: 'Andika', sans-serif; color: #1F2A1F; display: flex; flex-direction: column; gap: 28px">
+  <header style="display: flex; flex-direction: column; gap: 6px">
+    <h1 style="margin: 0; font-family: 'Baloo 2', sans-serif; font-weight: 800; font-size: 40px; line-height: 44px">Bereket Çiftliği · Stil kılavuzu</h1>
+    <p style="margin: 0; font-size: 17px; color: #4B5A4B">Renk, yazı, ölçü ve bileşenler. Faz 2'de src/design ve src/ui bu sayfadan kurulur.</p>
+  </header>
+
+  <div style="display: flex; gap: 32px; align-items: flex-start">
+    <section style="width: 360px; display: flex; flex-direction: column; gap: 12px">
+      <h2 style="margin: 0; font-family: 'Baloo 2', sans-serif; font-weight: 700; font-size: 24px; line-height: 30px">Renkler</h2>
+      <div style="display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 10px 16px">
+        <div style="display: flex; gap: 10px; align-items: center"><span style="width: 48px; height: 48px; border-radius: 14px; background: #2E6B2F; flex: none"></span><span style="display: flex; flex-direction: column"><b style="font-size: 15px">grass-700</b><span style="font-size: 14px; color: #4B5A4B">#2E6B2F · ana düğme</span></span></div>
+        <div style="display: flex; gap: 10px; align-items: center"><span style="width: 48px; height: 48px; border-radius: 14px; background: #4E9F3D; flex: none"></span><span style="display: flex; flex-direction: column"><b style="font-size: 15px">grass-500</b><span style="font-size: 14px; color: #4B5A4B">#4E9F3D · ilerleme</span></span></div>
+        <div style="display: flex; gap: 10px; align-items: center"><span style="width: 48px; height: 48px; border-radius: 14px; background: #CDEBB5; flex: none"></span><span style="display: flex; flex-direction: column"><b style="font-size: 15px">grass-200</b><span style="font-size: 14px; color: #4B5A4B">#CDEBB5 · seçili zemin</span></span></div>
+        <div style="display: flex; gap: 10px; align-items: center"><span style="width: 48px; height: 48px; border-radius: 14px; background: #6F4B09; flex: none"></span><span style="display: flex; flex-direction: column"><b style="font-size: 15px">wheat-800</b><span style="font-size: 14px; color: #4B5A4B">#6F4B09 · rozet metni</span></span></div>
+        <div style="display: flex; gap: 10px; align-items: center"><span style="width: 48px; height: 48px; border-radius: 14px; background: #E9B949; flex: none"></span><span style="display: flex; flex-direction: column"><b style="font-size: 15px">wheat-500</b><span style="font-size: 14px; color: #4B5A4B">#E9B949 · seçili araç</span></span></div>
+        <div style="display: flex; gap: 10px; align-items: center"><span style="width: 48px; height: 48px; border-radius: 14px; background: #F7E3A1; flex: none"></span><span style="display: flex; flex-direction: column"><b style="font-size: 15px">wheat-200</b><span style="font-size: 14px; color: #4B5A4B">#F7E3A1 · rozet zemini</span></span></div>
+        <div style="display: flex; gap: 10px; align-items: center"><span style="width: 48px; height: 48px; border-radius: 14px; background: #1F6FA8; flex: none"></span><span style="display: flex; flex-direction: column"><b style="font-size: 15px">sky-700</b><span style="font-size: 14px; color: #4B5A4B">#1F6FA8 · bilgi, dinle</span></span></div>
+        <div style="display: flex; gap: 10px; align-items: center"><span style="width: 48px; height: 48px; border-radius: 14px; background: #DFF3FC; flex: none"></span><span style="display: flex; flex-direction: column"><b style="font-size: 15px">sky-100</b><span style="font-size: 14px; color: #4B5A4B">#DFF3FC · bilgi zemini</span></span></div>
+        <div style="display: flex; gap: 10px; align-items: center"><span style="width: 48px; height: 48px; border-radius: 14px; background: #D9774B; flex: none"></span><span style="display: flex; flex-direction: column"><b style="font-size: 15px">clay-500</b><span style="font-size: 14px; color: #4B5A4B">#D9774B · yalnız dolgu</span></span></div>
+        <div style="display: flex; gap: 10px; align-items: center"><span style="width: 48px; height: 48px; border-radius: 14px; background: #D9677B; flex: none"></span><span style="display: flex; flex-direction: column"><b style="font-size: 15px">rose-500</b><span style="font-size: 14px; color: #4B5A4B">#D9677B · sevgi</span></span></div>
+        <div style="display: flex; gap: 10px; align-items: center"><span style="width: 48px; height: 48px; border-radius: 14px; background: #FFF9EE; border: 2px solid #EADFC8; box-sizing: border-box; flex: none"></span><span style="display: flex; flex-direction: column"><b style="font-size: 15px">cream-50</b><span style="font-size: 14px; color: #4B5A4B">#FFF9EE · yüzey</span></span></div>
+        <div style="display: flex; gap: 10px; align-items: center"><span style="width: 48px; height: 48px; border-radius: 14px; background: #F3E6CC; flex: none"></span><span style="display: flex; flex-direction: column"><b style="font-size: 15px">parchment-200</b><span style="font-size: 14px; color: #4B5A4B">#F3E6CC · kenarlık</span></span></div>
+        <div style="display: flex; gap: 10px; align-items: center"><span style="width: 48px; height: 48px; border-radius: 14px; background: #1F2A1F; flex: none"></span><span style="display: flex; flex-direction: column"><b style="font-size: 15px">ink-900</b><span style="font-size: 14px; color: #4B5A4B">#1F2A1F · ana metin</span></span></div>
+        <div style="display: flex; gap: 10px; align-items: center"><span style="width: 48px; height: 48px; border-radius: 14px; background: #4B5A4B; flex: none"></span><span style="display: flex; flex-direction: column"><b style="font-size: 15px">ink-600</b><span style="font-size: 14px; color: #4B5A4B">#4B5A4B · ikincil metin</span></span></div>
+        <div style="display: flex; gap: 10px; align-items: center"><span style="width: 48px; height: 48px; border-radius: 14px; background: #2B2350; flex: none"></span><span style="display: flex; flex-direction: column"><b style="font-size: 15px">dusk-900</b><span style="font-size: 14px; color: #4B5A4B">#2B2350 · sembolik an</span></span></div>
+        <div style="display: flex; gap: 10px; align-items: center"><span style="width: 48px; height: 48px; border-radius: 14px; background: #F6D98B; flex: none"></span><span style="display: flex; flex-direction: column"><b style="font-size: 15px">lantern-300</b><span style="font-size: 14px; color: #4B5A4B">#F6D98B · gece vurgusu</span></span></div>
+      </div>
+      <p style="margin: 4px 0 0; font-size: 14px; line-height: 1.4; color: #4B5A4B">Metinde yalnız 700/800/900 tonları. 500 tonları dolgu ve büyük öğeler için. Durumlar renkle birlikte ikon ve metinle de anlatılır.</p>
+    </section>
+
+    <section style="width: 360px; display: flex; flex-direction: column; gap: 14px">
+      <h2 style="margin: 0; font-family: 'Baloo 2', sans-serif; font-weight: 700; font-size: 24px; line-height: 30px">Yazı</h2>
+      <div style="display: flex; flex-direction: column; gap: 2px"><span style="font-size: 14px; color: #4B5A4B">Baloo 2 · 800 · 38/42 · başlık</span><span style="font-family: 'Baloo 2', sans-serif; font-weight: 800; font-size: 38px; line-height: 42px; color: #2E6B2F">Bereket Çiftliği</span></div>
+      <div style="display: flex; flex-direction: column; gap: 2px"><span style="font-size: 14px; color: #4B5A4B">Baloo 2 · 700 · 22/28 · düğme ve kart başlığı</span><span style="font-family: 'Baloo 2', sans-serif; font-weight: 700; font-size: 22px; line-height: 28px">Oyuna başla</span></div>
+      <div style="display: flex; flex-direction: column; gap: 2px"><span style="font-size: 14px; color: #4B5A4B">Andika · 700 · 18/26 · talimat</span><span style="font-weight: 700; font-size: 18px; line-height: 26px">Koyunun yünü kirlenmiş.</span></div>
+      <div style="display: flex; flex-direction: column; gap: 2px"><span style="font-size: 14px; color: #4B5A4B">Andika · 400 · 16/22 · ikincil</span><span style="font-size: 16px; line-height: 22px">Bakımı tamamlanınca Meydan'a hazır olur.</span></div>
+      <div style="display: flex; flex-direction: column; gap: 2px"><span style="font-size: 14px; color: #4B5A4B">Baloo Bhaijaan 2 · 700 · Arapça arayüz</span><span lang="ar" dir="rtl" style="font-family: 'Baloo Bhaijaan 2', sans-serif; font-weight: 700; font-size: 26px; line-height: 34px; text-align: left">مزرعة البركة</span></div>
+      <div style="display: flex; flex-direction: column; gap: 2px"><span style="font-size: 14px; color: #4B5A4B">Amiri · 400 · besmele ve dua metinleri</span><span style="font-family: 'Amiri', serif; font-size: 34px; line-height: 44px; color: #8A5E0E">﷽</span></div>
+
+      <h2 style="margin: 10px 0 0; font-family: 'Baloo 2', sans-serif; font-weight: 700; font-size: 24px; line-height: 30px">Ölçüler</h2>
+      <ul style="margin: 0; padding: 0 0 0 18px; display: flex; flex-direction: column; gap: 6px; font-size: 15px; line-height: 1.35">
+        <li>Boşluk: 4 · 8 · 12 · 16 · 24 · 32</li>
+        <li>Köşe: 14 · 20 · 24 · 28 · 32</li>
+        <li>Dokunma: ana eylem ≥ 64 px, diğerleri ≥ 48 px</li>
+        <li>Dudak gölgesi: 0 6px 0 koyu ton</li>
+        <li>Hareket: 150–300 ms yay</li>
+      </ul>
+    </section>
+
+    <section style="width: 360px; display: flex; flex-direction: column; gap: 14px">
+      <h2 style="margin: 0; font-family: 'Baloo 2', sans-serif; font-weight: 700; font-size: 24px; line-height: 30px">Bileşenler</h2>
+      <button style="height: 64px; border: 0; border-radius: 22px; background: #2E6B2F; color: #FFF9EE; box-shadow: 0 6px 0 #1F4A20; font-family: 'Baloo 2', sans-serif; font-weight: 700; font-size: 22px">Ana düğme</button>
+      <div style="display: flex; gap: 12px">
+        <button style="flex: 1; height: 56px; border: 0; border-radius: 20px; background: #2E6B2F; color: #FFF9EE; box-shadow: 0 2px 0 #1F4A20; transform: translateY(4px); font-family: 'Baloo 2', sans-serif; font-weight: 700; font-size: 18px">Basılı</button>
+        <button disabled style="flex: 1; height: 56px; border: 0; border-radius: 20px; background: #E3D5BC; color: #4B5A4B; font-family: 'Baloo 2', sans-serif; font-weight: 700; font-size: 18px; cursor: default">Kapalı</button>
+      </div>
+      <div style="display: flex; gap: 12px; align-items: center">
+        <button style="height: 48px; padding: 0 18px; border-radius: 16px; border: 2px solid #2E6B2F; background: #FFF9EE; color: #2E6B2F; font-weight: 700; font-size: 16px; outline: 3px solid #1F6FA8; outline-offset: 3px">Odakta</button>
+        <button aria-label="Dinle" style="width: 48px; height: 48px; border-radius: 24px; border: 0; background: #DFF3FC; color: #1F6FA8; display: flex; align-items: center; justify-content: center"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 9.5h3.5L12 5.5v13l-4.5-4H4z"></path><path d="M15.5 9a4 4 0 0 1 0 6"></path><path d="M18 6.5a7.5 7.5 0 0 1 0 11"></path></svg></button>
+        <span role="img" aria-label="Başak: 35" style="height: 44px; box-sizing: border-box; padding: 0 14px 0 6px; display: flex; align-items: center; gap: 6px; background: #FFFFFF; border-radius: 22px; box-shadow: 0 4px 0 rgba(46, 60, 20, 0.16)"><span style="width: 32px; height: 32px; border-radius: 16px; background: #F7E3A1; display: flex; align-items: center; justify-content: center; color: #8A5E0E"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 21V8"></path><path d="M12 12c-2.5 0-4-1.6-4-4 2.5 0 4 1.6 4 4zM12 12c2.5 0 4-1.6 4-4-2.5 0-4 1.6-4 4zM12 16.5c-2.5 0-4-1.6-4-4 2.5 0 4 1.6 4 4zM12 16.5c2.5 0 4-1.6 4-4-2.5 0-4 1.6-4 4z"></path></svg></span><b style="font-family: 'Baloo 2', sans-serif; font-size: 20px">35</b></span>
+      </div>
+      <div style="display: flex; gap: 8px; flex-wrap: wrap">
+        <span style="height: 30px; padding: 0 12px; border-radius: 15px; background: #CDEBB5; color: #2E6B2F; font-weight: 700; font-size: 15px; line-height: 30px">Kurban olur</span>
+        <span style="height: 30px; padding: 0 12px; border-radius: 15px; background: #F7E3A1; color: #6F4B09; font-weight: 700; font-size: 15px; line-height: 30px">Bakım bekliyor</span>
+        <span style="height: 30px; padding: 0 12px; border-radius: 15px; background: #DFF3FC; color: #1F6FA8; font-weight: 700; font-size: 15px; line-height: 30px">Kurban olmaz</span>
+      </div>
+      <div style="display: flex; gap: 12px; align-items: flex-end; padding-top: 6px">
+        <button aria-label="Yem" style="width: 76px; height: 68px; border: 0; border-radius: 20px; background: #FCEFD2; color: #8A5E0E; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 2px"><svg width="30" height="30" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 2.5c2.6 0 4.3 3.6 4.3 8.3S14.6 19.5 12 19.5 7.7 15.5 7.7 10.8 9.4 2.5 12 2.5Z"></path><path d="M9.4 7.5h5.2M8.8 11h6.4M9.3 14.5h5.4"></path></svg><span style="font-size: 15px; font-weight: 700; color: #1F2A1F">Yem</span></button>
+        <button aria-label="Temizlik, seçili" aria-pressed="true" style="width: 76px; height: 68px; border: 0; border-radius: 20px; background: #E9B949; color: #1F2A1F; box-shadow: 0 5px 0 #B9862A; transform: translateY(-5px); display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 2px"><svg width="30" height="30" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M8 12V7.5a4 4 0 0 1 8 0V12"></path><rect x="4" y="12" width="16" height="4.5" rx="2"></rect><path d="M6.5 16.5v4M10 16.5v4M14 16.5v4M17.5 16.5v4"></path></svg><span style="font-size: 15px; font-weight: 700">Temizlik</span></button>
+        <span aria-hidden="true" style="position: relative; width: 52px; height: 52px; margin-left: 8px; border-radius: 18px; background: #FFFFFF; box-shadow: 0 0 0 5px rgba(233, 185, 73, 0.55), 0 6px 14px rgba(46, 60, 20, 0.2); display: flex; align-items: center; justify-content: center; color: #2E6B2F"><svg width="30" height="30" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M8 12V7.5a4 4 0 0 1 8 0V12"></path><rect x="4" y="12" width="16" height="4.5" rx="2"></rect><path d="M6.5 16.5v4M10 16.5v4M14 16.5v4M17.5 16.5v4"></path></svg></span>
+      </div>
+      <div role="img" aria-label="Adım göstergesi, 3 / 5" style="align-self: flex-start; height: 40px; padding: 0 14px; border-radius: 20px; background: #FFFFFF; box-shadow: 0 4px 0 #E3D5BC; display: flex; align-items: center; gap: 6px">
+        <span style="width: 14px; height: 10px; border-radius: 5px; background: #4E9F3D"></span><span style="width: 14px; height: 10px; border-radius: 5px; background: #4E9F3D"></span><span style="width: 28px; height: 10px; border-radius: 5px; background: #E9B949"></span><span style="width: 14px; height: 10px; border-radius: 5px; background: #E3D5BC"></span><span style="width: 14px; height: 10px; border-radius: 5px; background: #E3D5BC"></span>
+        <span style="margin-left: 4px; font-family: 'Baloo 2', sans-serif; font-weight: 700; font-size: 16px">3 / 5</span>
+      </div>
+      <p style="margin: 0; font-size: 14px; line-height: 1.4; color: #4B5A4B">Soldan sağa: araç, seçili araç, ipucu balonu (L0 altın halka). Odak halkası 3 px sky-700, 3 px boşluk.</p>
+    </section>
+  </div>
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"$preview":{"width":1240,"height":900}}'>
+class Component extends DCLogic {
+  renderVals() {
+    return {};
+  }
+}
+</script>
+</body>
+</html>

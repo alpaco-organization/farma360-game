@@ -1,0 +1,120 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<title>Hayvan kartı</title>
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Andika:wght@400;700&amp;family=Baloo+2:wght@600;700;800&amp;display=swap">
+<style>
+body{margin:0}
+a{color:#2E6B2F}a:hover{color:#1F4A20}
+button{font:inherit;cursor:pointer}
+</style>
+</helmet>
+<div style="width: 390px; height: 844px; position: relative; overflow: hidden; background: #86C462; font-family: 'Andika', sans-serif; color: #1F2A1F">
+  <svg width="390" height="844" viewBox="0 0 390 844" aria-hidden="true" style="position: absolute; left: 0; top: 0">
+    <rect width="390" height="300" fill="#CFEAF6"></rect>
+    <path d="M0 262C60 230 128 232 186 252C246 272 312 236 390 246V330H0Z" fill="#B9DE9A"></path>
+    <path d="M0 296C80 268 162 286 232 296C300 306 346 284 390 290V350H0Z" fill="#9BD077"></path>
+    <polygon points="20,236 92,184 164,236" fill="#9C4A26"></polygon>
+    <rect x="30" y="232" width="124" height="88" fill="#D9774B"></rect>
+    <rect width="390" height="844" fill="#1F2A1F" opacity="0.52"></rect>
+  </svg>
+
+  <section aria-label="Koyun bilgi kartı" style="position: absolute; left: 0; top: 150px; width: 390px; height: 694px; box-sizing: border-box; padding: 12px 24px 28px; background: #FFF9EE; border-radius: 32px 32px 0 0; box-shadow: 0 -8px 30px rgba(31, 42, 31, 0.3); display: flex; flex-direction: column; gap: 12px">
+    <span aria-hidden="true" style="align-self: center; width: 44px; height: 5px; border-radius: 3px; background: #D9CDB4"></span>
+    <button aria-label="Kapat" style="position: absolute; right: 16px; top: 16px; width: 48px; height: 48px; border-radius: 24px; border: 0; background: #F3E6CC; color: #1F2A1F; display: flex; align-items: center; justify-content: center">
+      <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"></path></svg>
+    </button>
+
+    <div role="img" aria-label="Koyun, yünü biraz kirli" style="align-self: center; width: 168px; height: 168px; border-radius: 84px; background: #E4F2D6; position: relative; overflow: hidden">
+      <span style="position: absolute; left: 4px; top: 6px"><dc-import name="Koyun" size="160" mood="neutral" dirty="true" hint-size="160px,160px"></dc-import></span>
+    </div>
+
+    <div style="display: flex; align-items: center; justify-content: space-between; height: 44px">
+      <h2 style="margin: 0; font-family: 'Baloo 2', sans-serif; font-weight: 800; font-size: 32px; line-height: 40px">Koyun</h2>
+      <span style="display: flex; align-items: center; gap: 6px; height: 34px; padding: 0 14px; border-radius: 17px; background: #F7E3A1; color: #6F4B09; font-size: 15px; font-weight: 700">
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="8.5"></circle><path d="M12 7.5V12l3 2"></path></svg>
+        Bakım bekliyor
+      </span>
+    </div>
+
+    <ul aria-label="İhtiyaçlar" style="margin: 0; padding: 0; list-style: none; display: flex; justify-content: space-between">
+      <li style="width: 76px; display: flex; flex-direction: column; align-items: center; gap: 6px">
+        <span role="img" aria-label="Tokluk: iyi" style="position: relative; width: 64px; height: 64px; display: block; color: #2E6B2F">
+          <svg width="64" height="64" viewBox="0 0 64 64" aria-hidden="true" style="position: absolute; left: 0; top: 0"><circle cx="32" cy="32" r="28" fill="none" stroke="#EADFC8" stroke-width="7"></circle><circle cx="32" cy="32" r="28" fill="none" stroke="#4E9F3D" stroke-width="7" stroke-linecap="round" stroke-dasharray="114 176" transform="rotate(-90 32 32)"></circle></svg>
+          <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" style="position: absolute; left: 19px; top: 19px"><path d="M12 2.5c2.6 0 4.3 3.6 4.3 8.3S14.6 19.5 12 19.5 7.7 15.5 7.7 10.8 9.4 2.5 12 2.5Z"></path><path d="M9.4 7.5h5.2M8.8 11h6.4M9.3 14.5h5.4"></path></svg>
+        </span>
+        <span style="font-size: 15px; font-weight: 700">Tokluk</span>
+      </li>
+      <li style="width: 76px; display: flex; flex-direction: column; align-items: center; gap: 6px">
+        <span role="img" aria-label="Su: iyi" style="position: relative; width: 64px; height: 64px; display: block; color: #1F6FA8">
+          <svg width="64" height="64" viewBox="0 0 64 64" aria-hidden="true" style="position: absolute; left: 0; top: 0"><circle cx="32" cy="32" r="28" fill="none" stroke="#EADFC8" stroke-width="7"></circle><circle cx="32" cy="32" r="28" fill="none" stroke="#2F86C4" stroke-width="7" stroke-linecap="round" stroke-dasharray="97 176" transform="rotate(-90 32 32)"></circle></svg>
+          <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" style="position: absolute; left: 19px; top: 19px"><path d="M12 3.5c3.5 4.4 6 7.9 6 10.9a6 6 0 0 1-12 0c0-3 2.5-6.5 6-10.9Z"></path></svg>
+        </span>
+        <span style="font-size: 15px; font-weight: 700">Su</span>
+      </li>
+      <li style="width: 76px; display: flex; flex-direction: column; align-items: center; gap: 6px">
+        <span role="img" aria-label="Temizlik: bekliyor" style="position: relative; width: 64px; height: 64px; display: block; color: #6F4B09">
+          <svg width="64" height="64" viewBox="0 0 64 64" aria-hidden="true" style="position: absolute; left: 0; top: 0"><circle cx="32" cy="32" r="28" fill="#FCEFD2" stroke="#EADFC8" stroke-width="7"></circle><circle cx="32" cy="32" r="28" fill="none" stroke="#E9B949" stroke-width="7" stroke-linecap="round" stroke-dasharray="88 176" transform="rotate(-90 32 32)"></circle></svg>
+          <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" style="position: absolute; left: 19px; top: 19px"><path d="M8 12V7.5a4 4 0 0 1 8 0V12"></path><rect x="4" y="12" width="16" height="4.5" rx="2"></rect><path d="M6.5 16.5v4M10 16.5v4M14 16.5v4M17.5 16.5v4"></path></svg>
+          <span style="position: absolute; right: -2px; top: -2px; width: 20px; height: 20px; border-radius: 10px; background: #E9B949; box-shadow: 0 0 0 3px #FFF9EE; color: #1F2A1F; font-size: 14px; font-weight: 700; line-height: 20px; text-align: center">!</span>
+        </span>
+        <span style="font-size: 15px; font-weight: 700">Temizlik</span>
+      </li>
+      <li style="width: 76px; display: flex; flex-direction: column; align-items: center; gap: 6px">
+        <span role="img" aria-label="Sevgi: orta" style="position: relative; width: 64px; height: 64px; display: block; color: #B23A50">
+          <svg width="64" height="64" viewBox="0 0 64 64" aria-hidden="true" style="position: absolute; left: 0; top: 0"><circle cx="32" cy="32" r="28" fill="none" stroke="#EADFC8" stroke-width="7"></circle><circle cx="32" cy="32" r="28" fill="none" stroke="#D9677B" stroke-width="7" stroke-linecap="round" stroke-dasharray="70 176" transform="rotate(-90 32 32)"></circle></svg>
+          <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" style="position: absolute; left: 19px; top: 19px"><path d="M12 20s-7-4.4-7-10a4 4 0 0 1 7-2.6A4 4 0 0 1 19 10c0 5.6-7 10-7 10Z"></path></svg>
+        </span>
+        <span style="font-size: 15px; font-weight: 700">Sevgi</span>
+      </li>
+    </ul>
+
+    <div style="display: flex; align-items: center; justify-content: space-between; height: 28px">
+      <span style="font-size: 16px; font-weight: 700">Bağımız</span>
+      <span role="img" aria-label="Bağ: 5 kalpten 3'ü dolu" style="display: flex; gap: 6px">
+        <svg width="24" height="24" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 20s-7-4.4-7-10a4 4 0 0 1 7-2.6A4 4 0 0 1 19 10c0 5.6-7 10-7 10Z" fill="#D9677B"></path></svg>
+        <svg width="24" height="24" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 20s-7-4.4-7-10a4 4 0 0 1 7-2.6A4 4 0 0 1 19 10c0 5.6-7 10-7 10Z" fill="#D9677B"></path></svg>
+        <svg width="24" height="24" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 20s-7-4.4-7-10a4 4 0 0 1 7-2.6A4 4 0 0 1 19 10c0 5.6-7 10-7 10Z" fill="#D9677B"></path></svg>
+        <svg width="24" height="24" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 20s-7-4.4-7-10a4 4 0 0 1 7-2.6A4 4 0 0 1 19 10c0 5.6-7 10-7 10Z" fill="none" stroke="#E2B7BF" stroke-width="2"></path></svg>
+        <svg width="24" height="24" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 20s-7-4.4-7-10a4 4 0 0 1 7-2.6A4 4 0 0 1 19 10c0 5.6-7 10-7 10Z" fill="none" stroke="#E2B7BF" stroke-width="2"></path></svg>
+      </span>
+    </div>
+
+    <div style="padding: 16px; border-radius: 24px; background: #FFFFFF; border: 2px solid #F3E6CC; display: flex; flex-direction: column; gap: 12px">
+      <div style="display: flex; align-items: center; gap: 14px">
+        <span style="width: 56px; height: 56px; border-radius: 18px; background: #E9B949; display: flex; align-items: center; justify-content: center; color: #1F2A1F">
+          <svg width="30" height="30" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M8 12V7.5a4 4 0 0 1 8 0V12"></path><rect x="4" y="12" width="16" height="4.5" rx="2"></rect><path d="M6.5 16.5v4M10 16.5v4M14 16.5v4M17.5 16.5v4"></path></svg>
+        </span>
+        <div style="display: flex; flex-direction: column">
+          <span style="font-size: 15px; color: #4B5A4B">Sıradaki adım</span>
+          <span style="font-family: 'Baloo 2', sans-serif; font-weight: 700; font-size: 22px; line-height: 26px">Temizlik</span>
+        </div>
+      </div>
+      <p style="margin: 0; font-size: 16px; line-height: 1.35">Yem ve su tamam. Şimdi temizlik zamanı.</p>
+      <button style="height: 60px; border: 0; border-radius: 20px; background: #2E6B2F; color: #FFF9EE; box-shadow: 0 6px 0 #1F4A20; font-family: 'Baloo 2', sans-serif; font-weight: 700; font-size: 22px; display: flex; align-items: center; justify-content: center; gap: 10px">
+        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M8 12V7.5a4 4 0 0 1 8 0V12"></path><rect x="4" y="12" width="16" height="4.5" rx="2"></rect><path d="M6.5 16.5v4M10 16.5v4M14 16.5v4M17.5 16.5v4"></path></svg>
+        Temizle
+      </button>
+    </div>
+    <p style="margin: 0; display: flex; align-items: center; gap: 8px; font-size: 15px; color: #4B5A4B">
+      <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 5.5c6 3 12 3 18 0"></path><path d="M5.5 6.6l1.4 4.4 1.6-3.8M10.6 7.6l1.4 4.4 1.4-4.4M15.5 7.2l1.6 3.8 1.4-4.4"></path></svg>
+      Bakımı tamamlanınca Meydan'a hazır olur.
+    </p>
+  </section>
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"$preview":{"width":390,"height":844}}'>
+class Component extends DCLogic {
+  renderVals() {
+    return {};
+  }
+}
+</script>
+</body>
+</html>

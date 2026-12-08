@@ -1,0 +1,77 @@
+/* Farma360 (eski adıyla Bereket Çiftliği) — tasarım token'ları (v1, 2026-12-08)
+   Kaynak: Design tuvali "Bereket Çiftliği — Arayüz Tasarımı" › Stil kılavuzu.
+   Metinde yalnız 700/800/900 tonları; 500 tonları dolgu ve büyük öğeler için. */
+:root {
+  /* Renk */
+  --grass-700: #2E6B2F;  /* ana düğme, vurgu metni (krem üstünde 6.1:1) */
+  --grass-800: #1F4A20;  /* ana düğme dudak gölgesi */
+  --grass-500: #4E9F3D;  /* ilerleme, başarı dolgu */
+  --grass-200: #CDEBB5;  /* seçili sekme / başarı zemini */
+  --grass-100: #F1F8EA;  /* tamamlanmış kart zemini */
+  --wheat-800: #6F4B09;  /* wheat-200 üstünde metin (6.1:1) */
+  --wheat-700: #8A5E0E;  /* krem üstünde ikon/başlık (5.4:1) */
+  --wheat-600: #B9862A;  /* seçili araç dudağı, yıldız kontur */
+  --wheat-500: #E9B949;  /* seçili araç, yıldız, ipucu halkası */
+  --wheat-200: #F7E3A1;  /* rozet zemini */
+  --wheat-100: #FCEFD2;  /* yem aracı zemini */
+  --sky-700: #1F6FA8;    /* bilgi, dinle, odak halkası */
+  --sky-500: #2F86C4;    /* su halkası */
+  --sky-300: #9ED8F5;    /* su, cam */
+  --sky-200: #CFEAF6;    /* gökyüzü */
+  --sky-100: #DFF3FC;    /* bilgi zemini */
+  --clay-500: #D9774B;   /* ahır, sıcak vurgu — yalnız dolgu */
+  --clay-700: #9C4A26;   /* çatı, paket ipi */
+  --rose-500: #D9677B;   /* sevgi */
+  --rose-700: #B23A50;   /* sevgi ikonu */
+  --rose-100: #FBE3E6;   /* sevgi aracı zemini */
+  --cream-50: #FFF9EE;   /* ana yüzey */
+  --parchment-200: #F3E6CC; /* kenarlık, ikincil yüzey */
+  --parchment-300: #EADFC8; /* ayraç, boş halka izi */
+  --parchment-400: #E3D5BC; /* kapalı düğme, ikincil dudak */
+  --ink-900: #1F2A1F;    /* ana metin */
+  --ink-600: #4B5A4B;    /* ikincil metin (krem üstünde 7.0:1) */
+  --dusk-900: #2B2350;   /* sembolik an zemini */
+  --dusk-700: #3A3068;   /* sembolik an kartı */
+  --lantern-300: #F6D98B;/* gece vurgusu */
+  --grass-field: #86C462;/* çayır */
+
+  /* Yazı */
+  --font-display: 'Baloo 2', system-ui, sans-serif;      /* 600/700/800 */
+  --font-body: 'Andika', system-ui, sans-serif;           /* 400/700 — tek katlı a/g */
+  --font-arabic-ui: 'Baloo Bhaijaan 2', system-ui, sans-serif;
+  --font-arabic-text: 'Amiri', 'Noto Naskh Arabic', serif; /* ﷽ ve dua metinleri */
+  --text-display: 38px;  --lh-display: 42px;
+  --text-title: 28px;    --lh-title: 34px;
+  --text-heading: 22px;  --lh-heading: 28px;
+  --text-instruction: 18px; --lh-instruction: 26px; /* çocuk talimatı, en az 17px */
+  --text-body: 16px;     --lh-body: 22px;          /* çocuk metni alt sınırı */
+  --text-label: 15px;    --lh-label: 20px;         /* etiket, rozet */
+  --text-meta: 14px;     --lh-meta: 20px;          /* yalnız ebeveyn alanı / nav */
+
+  /* Boşluk ve köşe */
+  --space-1: 4px; --space-2: 8px; --space-3: 12px; --space-4: 16px; --space-6: 24px; --space-8: 32px;
+  --radius-sm: 14px; --radius-md: 20px; --radius-lg: 24px; --radius-xl: 28px; --radius-sheet: 32px; --radius-pill: 999px;
+
+  /* Dokunma */
+  --hit-primary: 64px;   /* ana eylem */
+  --hit-min: 48px;       /* diğer her şey */
+  --tool-size: 76px;     /* araç rafı düğmesi (76×68) */
+
+  /* Gölge ve dudak */
+  --lip-primary: 0 6px 0 var(--grass-800);
+  --lip-primary-pressed: 0 2px 0 var(--grass-800);
+  --lip-wheat: 0 5px 0 var(--wheat-600);
+  --lip-soft: 0 4px 0 var(--parchment-400);
+  --shadow-card: 0 6px 16px rgba(60, 40, 10, 0.14);
+  --shadow-sheet: 0 -8px 30px rgba(31, 42, 31, 0.3);
+  --ring-hint: 0 0 0 5px rgba(233, 185, 73, 0.55);
+  --focus-ring: 3px solid var(--sky-700); --focus-offset: 3px;
+
+  /* Hareket */
+  --dur-fast: 150ms; --dur-base: 220ms; --dur-slow: 300ms; --dur-sheet: 280ms;
+  --ease-out: cubic-bezier(0.2, 0.8, 0.2, 1);
+  --ease-spring-hint: cubic-bezier(0.34, 1.56, 0.64, 1);
+}
+@media (prefers-reduced-motion: reduce) {
+  :root { --dur-fast: 1ms; --dur-base: 120ms; --dur-slow: 120ms; --dur-sheet: 120ms; }
+}

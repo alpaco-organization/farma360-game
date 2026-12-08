@@ -1,0 +1,123 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<title>Ana sayfa</title>
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Andika:wght@400;700&amp;family=Baloo+2:wght@600;700;800&amp;display=swap">
+<style>
+body{margin:0}
+a{color:#2E6B2F}a:hover{color:#1F4A20}
+button{font:inherit;cursor:pointer}
+</style>
+</helmet>
+<div style="width: 390px; height: 844px; position: relative; overflow: hidden; background: #CFEAF6; font-family: 'Andika', sans-serif; color: #1F2A1F">
+  <svg width="390" height="844" viewBox="0 0 390 844" aria-hidden="true" style="position: absolute; left: 0; top: 0">
+    <rect width="390" height="844" fill="#86C462"></rect>
+    <rect width="390" height="420" fill="#CFEAF6"></rect>
+    <circle cx="336" cy="300" r="50" fill="#F7E3A1" opacity="0.45"></circle>
+    <circle cx="336" cy="300" r="30" fill="#F7E3A1"></circle>
+    <g fill="#FFF9EE">
+      <circle cx="40" cy="300" r="13"></circle><circle cx="58" cy="292" r="18"></circle><circle cx="77" cy="300" r="13"></circle><rect x="30" y="300" width="58" height="13" rx="6.5"></rect>
+    </g>
+    <path d="M0 392C70 356 140 360 200 380C262 400 320 366 390 374V470H0Z" fill="#B9DE9A"></path>
+    <path d="M0 430C84 402 170 420 240 430C306 440 350 418 390 424V480H0Z" fill="#9BD077"></path>
+    <polygon points="16,412 71,372 126,412" fill="#9C4A26"></polygon>
+    <rect x="22" y="408" width="98" height="64" fill="#D9774B"></rect>
+    <polygon points="10,416 71,368 132,416 125,421 71,378 17,421" fill="#7E3A1D"></polygon>
+    <circle cx="71" cy="395" r="6" fill="#FFF9EE"></circle>
+    <rect x="54" y="430" width="34" height="42" rx="3" fill="#FFF9EE"></rect>
+    <path d="M57 433l28 36M85 433l-28 36" stroke="#D9774B" stroke-width="3"></path>
+    <rect y="466" width="390" height="90" fill="#E9B949"></rect>
+    <g stroke="#C99A2E" stroke-width="2.5" stroke-linecap="round" fill="none">
+      <path d="M14 470v-12M34 474v-14M54 470v-12M74 474v-14M94 470v-12M114 474v-14M134 470v-12M154 474v-14M174 470v-12M194 474v-14M214 470v-12M234 474v-14M254 470v-12M274 474v-14M294 470v-12M314 474v-14M334 470v-12M354 474v-14M374 470v-12"></path>
+      <path d="M8 500h28M60 512h34M120 498h30M180 510h28M240 500h34M300 512h30M350 500h28"></path>
+    </g>
+  </svg>
+
+  <button aria-label="Sesi kapat" style="position: absolute; left: 16px; top: 16px; width: 52px; height: 52px; border-radius: 26px; border: 0; background: #FFF9EE; box-shadow: 0 4px 0 #E3D5BC; display: flex; align-items: center; justify-content: center; color: #2E6B2F">
+    <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 9.5h3.5L12 5.5v13l-4.5-4H4z"></path><path d="M15.5 9a4 4 0 0 1 0 6"></path><path d="M18 6.5a7.5 7.5 0 0 1 0 11"></path></svg>
+  </button>
+  <button aria-label="Büyükler için ayarlar" style="position: absolute; right: 16px; top: 16px; width: 52px; height: 52px; border-radius: 26px; border: 0; background: #FFF9EE; box-shadow: 0 4px 0 #E3D5BC; display: flex; align-items: center; justify-content: center; color: #2E6B2F">
+    <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="5" y="10.5" width="14" height="10" rx="3"></rect><path d="M8 10.5V8a4 4 0 0 1 8 0v2.5"></path></svg>
+  </button>
+
+  <div style="position: absolute; left: 75px; top: 40px; width: 240px; height: 240px">
+    <svg width="240" height="240" viewBox="0 0 240 240" aria-hidden="true" style="position: absolute; left: 0; top: 0">
+      <path d="M120 8L152 40H200V88L232 120L200 152V200H152L120 232L88 200H40V152L8 120L40 88V40H88Z" fill="#FFF9EE" stroke="#E9B949" stroke-width="5" stroke-linejoin="round"></path>
+      <circle cx="120" cy="120" r="78" fill="none" stroke="#F7E3A1" stroke-width="3"></circle>
+    </svg>
+    <div style="position: absolute; left: 0; top: 58px; width: 240px; display: flex; flex-direction: column; align-items: center; gap: 4px">
+      <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="#C99A2E" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 21V8"></path><path d="M12 12c-2.5 0-4-1.6-4-4 2.5 0 4 1.6 4 4zM12 12c2.5 0 4-1.6 4-4-2.5 0-4 1.6-4 4zM12 16.5c-2.5 0-4-1.6-4-4 2.5 0 4 1.6 4 4zM12 16.5c2.5 0 4-1.6 4-4-2.5 0-4 1.6-4 4z"></path></svg>
+      <h1 style="margin: 0; font-family: 'Baloo 2', sans-serif; font-weight: 800; line-height: 0.92; text-align: center"><span style="display: block; font-size: 50px; color: #2E6B2F">Bereket</span><span style="display: block; font-size: 36px; color: #8A5E0E">Çiftliği</span></h1>
+    </div>
+  </div>
+
+  <div style="position: absolute; left: 40px; top: 300px; width: 230px; padding: 10px 14px; box-sizing: border-box; background: #FFFFFF; border-radius: 20px; box-shadow: 0 6px 16px rgba(60, 40, 10, 0.14); font-size: 17px; font-weight: 700; line-height: 1.3">
+    Hoş geldin! Hayvanlar seni bekliyor.
+    <svg width="18" height="20" viewBox="0 0 18 20" aria-hidden="true" style="position: absolute; right: -12px; top: 22px"><path d="M0 2C8 6 14 10 18 18C10 16 4 14 0 14Z" fill="#FFFFFF"></path></svg>
+  </div>
+
+  <div role="img" aria-label="Rehber leylek Bilge el sallıyor" style="position: absolute; left: 226px; top: 300px">
+    <dc-import name="Bilge" size="150" pose="wave" mood="happy" hint-size="150px,180px"></dc-import>
+  </div>
+  <div aria-hidden="true" style="position: absolute; left: 116px; top: 398px">
+    <dc-import name="Koyun" size="92" mood="happy" hint-size="92px,92px"></dc-import>
+  </div>
+  <div aria-hidden="true" style="position: absolute; left: 14px; top: 440px">
+    <dc-import name="Tavuk" size="60" mood="happy" hint-size="60px,60px"></dc-import>
+  </div>
+
+  <div style="position: absolute; left: 0; top: 548px; width: 390px; height: 296px; box-sizing: border-box; padding: 24px 24px 28px; background: #FFF9EE; border-radius: 32px 32px 0 0; box-shadow: 0 -6px 24px rgba(60, 40, 10, 0.12); display: flex; flex-direction: column; gap: 16px">
+    <h2 style="margin: 0; font-family: 'Baloo 2', sans-serif; font-weight: 700; font-size: 22px; line-height: 28px">Kim oynuyor?</h2>
+    <div style="display: flex; justify-content: space-between">
+      <button aria-label="Kuzu profili, seçili" aria-pressed="true" style="width: 72px; border: 0; background: none; padding: 0; display: flex; flex-direction: column; align-items: center; gap: 6px; color: #1F2A1F">
+        <span style="position: relative; width: 64px; height: 64px; display: block">
+          <span style="position: absolute; inset: 0; border-radius: 32px; overflow: hidden; background: #DFF3FC; box-shadow: 0 0 0 4px #E9B949">
+            <span style="position: absolute; left: -23px; top: -18px"><dc-import name="Koyun" size="110" mood="happy" hint-size="110px,110px"></dc-import></span>
+          </span>
+          <span style="position: absolute; right: -6px; top: -6px; width: 24px; height: 24px; border-radius: 12px; background: #2E6B2F; color: #FFF9EE; display: flex; align-items: center; justify-content: center; box-shadow: 0 0 0 3px #FFF9EE">
+            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"></path></svg>
+          </span>
+        </span>
+        <span style="font-size: 16px; font-weight: 700">Kuzu</span>
+      </button>
+      <button aria-label="Civciv profili" style="width: 72px; border: 0; background: none; padding: 0; display: flex; flex-direction: column; align-items: center; gap: 6px; color: #1F2A1F">
+        <span style="position: relative; width: 64px; height: 64px; display: block; border-radius: 32px; overflow: hidden; background: #FCEFD2">
+          <span style="position: absolute; left: -23px; top: -6px"><dc-import name="Tavuk" size="110" mood="neutral" hint-size="110px,110px"></dc-import></span>
+        </span>
+        <span style="font-size: 16px">Civciv</span>
+      </button>
+      <button aria-label="Buzağı profili" style="width: 72px; border: 0; background: none; padding: 0; display: flex; flex-direction: column; align-items: center; gap: 6px; color: #1F2A1F">
+        <span style="position: relative; width: 64px; height: 64px; display: block; border-radius: 32px; overflow: hidden; background: #E4F2D6">
+          <span style="position: absolute; left: -23px; top: -16px"><dc-import name="Dana" size="110" mood="neutral" hint-size="110px,110px"></dc-import></span>
+        </span>
+        <span style="font-size: 16px">Buzağı</span>
+      </button>
+      <button aria-label="Yeni profil ekle" style="width: 72px; border: 0; background: none; padding: 0; display: flex; flex-direction: column; align-items: center; gap: 6px; color: #4B5A4B">
+        <span style="width: 64px; height: 64px; box-sizing: border-box; border-radius: 32px; border: 3px dashed #C9BFA8; display: flex; align-items: center; justify-content: center; color: #4B5A4B">
+          <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" aria-hidden="true"><path d="M12 5v14M5 12h14"></path></svg>
+        </span>
+        <span style="font-size: 16px">Ekle</span>
+      </button>
+    </div>
+    <button style="height: 64px; margin-top: 4px; border: 0; border-radius: 22px; background: #2E6B2F; color: #FFF9EE; box-shadow: 0 6px 0 #1F4A20; font-family: 'Baloo 2', sans-serif; font-weight: 700; font-size: 24px; display: flex; align-items: center; justify-content: center; gap: 10px">
+      <svg width="26" height="26" viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5.5v13l10.5-6.5z" fill="currentColor"></path></svg>
+      Oyuna başla
+    </button>
+  </div>
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"$preview":{"width":390,"height":844}}'>
+class Component extends DCLogic {
+  renderVals() {
+    return {};
+  }
+}
+</script>
+</body>
+</html>

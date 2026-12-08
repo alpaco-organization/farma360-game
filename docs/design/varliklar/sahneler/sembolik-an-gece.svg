@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="390" height="844" viewBox="0 0 390 844" aria-hidden="true">
+    <defs>
+      <pattern id="sekizKose" width="48" height="48" patternUnits="userSpaceOnUse">
+        <rect x="18" y="18" width="12" height="12" fill="#342A5F"></rect>
+        <polygon points="24,15.5 32.5,24 24,32.5 15.5,24" fill="#342A5F"></polygon>
+      </pattern>
+    </defs>
+    <rect width="390" height="844" fill="#2B2350"></rect>
+    <rect width="390" height="844" fill="url(#sekizKose)"></rect>
+    <g fill="#F6E7B8">
+      <circle cx="40" cy="96" r="1.8"></circle><circle cx="352" cy="120" r="2.2"></circle><circle cx="280" cy="636" r="1.6"></circle><circle cx="120" cy="640" r="1.8"></circle>
+      <circle cx="350" cy="560" r="2"></circle><circle cx="22" cy="560" r="1.6"></circle><circle cx="230" cy="660" r="1.4"></circle>
+      <path d="M210 600l2 6 6 2-6 2-2 6-2-6-6-2 6-2z"></path><path d="M60 600l1.5 4.5 4.5 1.5-4.5 1.5-1.5 4.5-1.5-4.5-4.5-1.5 4.5-1.5z"></path>
+    </g>
+    <circle cx="330" cy="600" r="26" fill="#F6E7B8"></circle>
+    <circle cx="341" cy="592" r="23" fill="#2B2350"></circle>
+    <path d="M0 720h40v-30l20-16 20 16v30h40v-50a20 20 0 0 1 40 0v50h24v-36l28-22 28 22v36h30c0-40 20-66 50-66s50 26 50 66h20V844H0Z" fill="#211A40"></path>
+  </svg>

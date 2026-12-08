@@ -1,0 +1,71 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<title>Ebeveyn kapısı</title>
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Andika:wght@400;700&amp;family=Baloo+2:wght@600;700;800&amp;display=swap">
+<style>
+body{margin:0}
+a{color:#2E6B2F}a:hover{color:#1F4A20}
+button{font:inherit;cursor:pointer}
+</style>
+</helmet>
+<div style="width: 390px; height: 844px; position: relative; overflow: hidden; background: #86C462; font-family: 'Andika', sans-serif; color: #1F2A1F">
+  <svg width="390" height="844" viewBox="0 0 390 844" aria-hidden="true" style="position: absolute; left: 0; top: 0">
+    <rect width="390" height="420" fill="#CFEAF6"></rect>
+    <path d="M0 392C70 356 140 360 200 380C262 400 320 366 390 374V470H0Z" fill="#B9DE9A"></path>
+    <rect y="466" width="390" height="90" fill="#E9B949"></rect>
+    <rect y="548" width="390" height="296" fill="#FFF9EE"></rect>
+    <rect width="390" height="844" fill="#1F2A1F" opacity="0.58"></rect>
+  </svg>
+
+  <section role="dialog" aria-modal="true" aria-labelledby="gate-title" style="position: absolute; left: 20px; top: 96px; width: 350px; box-sizing: border-box; padding: 24px; border-radius: 32px; background: #FFF9EE; box-shadow: 0 16px 40px rgba(31, 42, 31, 0.35); display: flex; flex-direction: column; gap: 14px">
+    <button aria-label="Kapat" style="position: absolute; right: 16px; top: 16px; width: 48px; height: 48px; border-radius: 24px; border: 0; background: #F3E6CC; color: #1F2A1F; display: flex; align-items: center; justify-content: center">
+      <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"></path></svg>
+    </button>
+    <span style="width: 56px; height: 56px; border-radius: 18px; background: #DFF3FC; color: #1F6FA8; display: flex; align-items: center; justify-content: center">
+      <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="5" y="10.5" width="14" height="10" rx="3"></rect><path d="M8 10.5V8a4 4 0 0 1 8 0v2.5"></path></svg>
+    </span>
+    <div style="display: flex; flex-direction: column; gap: 4px">
+      <h1 id="gate-title" style="margin: 0; font-family: 'Baloo 2', sans-serif; font-weight: 800; font-size: 26px; line-height: 30px">Bu bölüm büyükler için</h1>
+      <p style="margin: 0; font-size: 16px; color: #4B5A4B">Devam etmek için soruyu yanıtlayın.</p>
+    </div>
+    <p style="margin: 0; padding: 14px; border-radius: 20px; background: #FFFFFF; border: 2px solid #F3E6CC; font-family: 'Baloo 2', sans-serif; font-weight: 700; font-size: 22px; line-height: 28px; text-align: center">On yedi çarpı altı kaç eder?</p>
+    <label style="display: flex; flex-direction: column; gap: 6px; font-size: 15px; font-weight: 700">
+      Cevap
+      <input type="text" inputmode="numeric" value="10" readonly style="height: 56px; box-sizing: border-box; padding: 0 16px; border-radius: 16px; border: 3px solid #1F6FA8; background: #FFFFFF; font-family: 'Baloo 2', sans-serif; font-weight: 700; font-size: 28px; letter-spacing: 6px; color: #1F2A1F">
+    </label>
+    <div role="group" aria-label="Sayı tuşları" style="display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 10px">
+      <button style="height: 56px; border-radius: 16px; border: 2px solid #EADFC8; background: #FFFFFF; box-shadow: 0 4px 0 #EADFC8; font-family: 'Baloo 2', sans-serif; font-weight: 700; font-size: 24px; color: #1F2A1F">1</button>
+      <button style="height: 56px; border-radius: 16px; border: 2px solid #EADFC8; background: #FFFFFF; box-shadow: 0 4px 0 #EADFC8; font-family: 'Baloo 2', sans-serif; font-weight: 700; font-size: 24px; color: #1F2A1F">2</button>
+      <button style="height: 56px; border-radius: 16px; border: 2px solid #EADFC8; background: #FFFFFF; box-shadow: 0 4px 0 #EADFC8; font-family: 'Baloo 2', sans-serif; font-weight: 700; font-size: 24px; color: #1F2A1F">3</button>
+      <button style="height: 56px; border-radius: 16px; border: 2px solid #EADFC8; background: #FFFFFF; box-shadow: 0 4px 0 #EADFC8; font-family: 'Baloo 2', sans-serif; font-weight: 700; font-size: 24px; color: #1F2A1F">4</button>
+      <button style="height: 56px; border-radius: 16px; border: 2px solid #EADFC8; background: #FFFFFF; box-shadow: 0 4px 0 #EADFC8; font-family: 'Baloo 2', sans-serif; font-weight: 700; font-size: 24px; color: #1F2A1F">5</button>
+      <button style="height: 56px; border-radius: 16px; border: 2px solid #EADFC8; background: #FFFFFF; box-shadow: 0 4px 0 #EADFC8; font-family: 'Baloo 2', sans-serif; font-weight: 700; font-size: 24px; color: #1F2A1F">6</button>
+      <button style="height: 56px; border-radius: 16px; border: 2px solid #EADFC8; background: #FFFFFF; box-shadow: 0 4px 0 #EADFC8; font-family: 'Baloo 2', sans-serif; font-weight: 700; font-size: 24px; color: #1F2A1F">7</button>
+      <button style="height: 56px; border-radius: 16px; border: 2px solid #EADFC8; background: #FFFFFF; box-shadow: 0 4px 0 #EADFC8; font-family: 'Baloo 2', sans-serif; font-weight: 700; font-size: 24px; color: #1F2A1F">8</button>
+      <button style="height: 56px; border-radius: 16px; border: 2px solid #EADFC8; background: #FFFFFF; box-shadow: 0 4px 0 #EADFC8; font-family: 'Baloo 2', sans-serif; font-weight: 700; font-size: 24px; color: #1F2A1F">9</button>
+      <button aria-label="Sil" style="height: 56px; border-radius: 16px; border: 2px solid #EADFC8; background: #F3E6CC; box-shadow: 0 4px 0 #E3D5BC; color: #1F2A1F; display: flex; align-items: center; justify-content: center">
+        <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 6h11v12H9l-6-6z"></path><path d="M12.5 9.5l5 5M17.5 9.5l-5 5"></path></svg>
+      </button>
+      <button style="height: 56px; border-radius: 16px; border: 2px solid #EADFC8; background: #FFFFFF; box-shadow: 0 4px 0 #EADFC8; font-family: 'Baloo 2', sans-serif; font-weight: 700; font-size: 24px; color: #1F2A1F">0</button>
+      <button style="height: 56px; border-radius: 16px; border: 0; background: #2E6B2F; box-shadow: 0 4px 0 #1F4A20; font-family: 'Baloo 2', sans-serif; font-weight: 700; font-size: 20px; color: #FFF9EE">Tamam</button>
+    </div>
+    <p style="margin: 0; font-size: 15px; line-height: 1.35; color: #4B5A4B">Üç yanlış denemeden sonra 60 saniye beklenir. Soru her açılışta değişir.</p>
+  </section>
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"$preview":{"width":390,"height":844}}'>
+class Component extends DCLogic {
+  renderVals() {
+    return {};
+  }
+}
+</script>
+</body>
+</html>

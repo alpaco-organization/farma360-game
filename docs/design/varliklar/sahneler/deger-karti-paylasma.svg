@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="216" height="118" viewBox="0 0 216 118" aria-hidden="true">
+      <rect width="216" height="118" rx="18" fill="#FDEBCB"></rect>
+      <circle cx="182" cy="28" r="13" fill="#F7E3A1"></circle>
+      <path d="M0 94c40-14 78-14 108-6s68 10 108-4V118H0Z" fill="#B9DE9A"></path>
+      <rect x="18" y="62" width="44" height="34" fill="#FFF3DF" stroke="#E3CDB8" stroke-width="2"></rect><polygon points="13,64 40,43 67,64" fill="#B85F37"></polygon><rect x="34" y="76" width="12" height="20" rx="2" fill="#B07A4A"></rect>
+      <rect x="154" y="62" width="44" height="34" fill="#FFF3DF" stroke="#E3CDB8" stroke-width="2"></rect><polygon points="149,64 176,43 203,64" fill="#B85F37"></polygon><rect x="170" y="76" width="12" height="20" rx="2" fill="#B07A4A"></rect>
+      <rect x="86" y="62" width="44" height="34" rx="6" fill="#E9D3A8" stroke="#C9A872" stroke-width="2.5"></rect>
+      <path d="M108 62v34M86 79h44" stroke="#9C4A26" stroke-width="2.5"></path>
+      <path d="M108 60c-5-9-14-5-9 0 2.5 2 6.5 2 9 0zm0 0c5-9 14-5 9 0-2.5 2-6.5 2-9 0z" fill="none" stroke="#9C4A26" stroke-width="2.5" stroke-linejoin="round"></path>
+      <path d="M108 38s-8-5-8-11a4.5 4.5 0 0 1 8-2.8 4.5 4.5 0 0 1 8 2.8c0 6-8 11-8 11z" fill="#D9677B"></path>
+    </svg>

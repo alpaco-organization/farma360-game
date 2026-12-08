@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="130" height="140" viewBox="0 0 130 140" role="img" aria-label="Bereket Ağacı, ikinci seviye" style="flex: none">
+      <ellipse cx="65" cy="132" rx="44" ry="6" fill="#2E3C14" opacity="0.14"></ellipse>
+      <path d="M58 132V92h14v40z" fill="#8A5E0E"></path>
+      <path d="M65 104l-18-14M66 98l16-12" stroke="#8A5E0E" stroke-width="6" stroke-linecap="round"></path>
+      <circle cx="65" cy="58" r="40" fill="#3E8A33"></circle><circle cx="34" cy="72" r="24" fill="#3E8A33"></circle><circle cx="98" cy="72" r="24" fill="#3E8A33"></circle>
+      <circle cx="58" cy="48" r="28" fill="#4E9F3D"></circle><circle cx="88" cy="60" r="18" fill="#4E9F3D"></circle><circle cx="34" cy="66" r="15" fill="#4E9F3D"></circle>
+      <g fill="#E9B949" stroke="#B9862A" stroke-width="1.5"><circle cx="46" cy="44" r="6"></circle><circle cx="80" cy="38" r="6"></circle><circle cx="96" cy="74" r="6"></circle><circle cx="30" cy="78" r="6"></circle><circle cx="64" cy="76" r="6"></circle></g>
+    </svg>
